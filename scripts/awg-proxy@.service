@@ -1,0 +1,13 @@
+[Unit]
+Description=AmneziaWG Proxy (%i)
+After=network.target
+
+[Service]
+Type=simple
+EnvironmentFile=/data/amneziawg/%i.env
+ExecStart=/data/amneziawg/awg-proxy
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
